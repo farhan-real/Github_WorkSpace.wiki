@@ -1,1 +1,1 @@
-##### This repository is free to be used anywhere and there are no copyrights
+##### The code in this repository is free to be used anywhere
