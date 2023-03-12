@@ -1,3 +1,5 @@
 # Welcome to the Github_WorkSpace wiki!
 
-Updates about this repository will be posted here along with some guides
+* Updates about this repository will be posted here along with some guides
+
+* This is my code and I saved this to github so that anyone can access it.
