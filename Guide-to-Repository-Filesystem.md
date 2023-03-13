@@ -9,5 +9,16 @@
 __________
 ### Ignored Files/Folders
 Ignore the following Files and Folders
-* .github
+* .github/workflows
 * .vscode
+* .gitignore
+* test.py
+
+___________
+### Notebook
+It is a Jupyter notebook I made for learning
+
+`It contains nothing special`
+___________
+### C++
+This is a folder specifically for C++ Programs
