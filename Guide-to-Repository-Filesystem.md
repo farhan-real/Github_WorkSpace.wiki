@@ -1,13 +1,13 @@
-## This is a Guide to this repository's Filesystem
+# This is a Guide to this repository's Filesystem
 
-### Contents
+## Contents
 1. Ignored Files/Folders
 2. Notebook
 3. C++
 4. Python
 
 __________
-### Ignored Files/Folders
+## Ignored Files/Folders
 Ignore the following Files and Folders
 * .github/workflows
 * .vscode
@@ -15,10 +15,17 @@ Ignore the following Files and Folders
 * test.py
 
 ___________
-### Notebook
+## Notebook
 It is a Jupyter notebook I made for learning
 
-`It contains nothing special`
+**It contains nothing special**
 ___________
-### C++
-This is a folder specifically for C++ Programs
+## C++
+This is a folder specifically for C++ Programs, it contains `.cpp` and `.exe` files
+
+#### Subfolders
+* OpenAI
+* Misc
+* Learning
+
+#### OpenAI
